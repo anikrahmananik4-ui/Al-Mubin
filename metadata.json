@@ -1,0 +1,7 @@
+{
+  "name": "Al-Mubin: Professional Islamic Companion",
+  "description": "A comprehensive, production-ready Islamic app featuring prayer times, full Quran with translations and audio, authentic Hadith, Duas, Qibla finder, and Tasbih counter.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
